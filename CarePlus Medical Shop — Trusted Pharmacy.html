@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://localhost:5173/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module">import { injectIntoGlobalHook } from "/@react-refresh";
+injectIntoGlobalHook(window);
+window.$RefreshReg$ = () => {};
+window.$RefreshSig$ = () => (type) => type;</script>
+
+    <script type="module" src="./CarePlus Medical Shop — Trusted Pharmacy_files/client"></script>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus Medical Shop — Trusted Pharmacy</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230284c7'/%3E%3Cpath d='M20 31s-9.5-5.7-9.5-13a5.5 5.5 0 0 1 9.5-3.8A5.5 5.5 0 0 1 29.5 18C29.5 25.3 20 31 20 31Z' fill='%23fff'/%3E%3Cpath d='M12.5 19h3.5l2-4 3 8 2-4h4.5' stroke='%230284c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <style type="text/css" data-vite-dev-id="C:/Users/acer/.gemini/antigravity/scratch/medical-shop-react/src/index.css">:root {
+  --bg: #f4f8fb;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 20px 16px 48px;
+}
+
+.app-shell {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.brand-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+}
+
+.brand h1 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #dcfce7;
+  color: #166534;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.status-pill.closed {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-pill .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+.status-pill.closed .dot {
+  background: #d97706;
+}
+
+.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.nav-btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.nav-btn:hover {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.nav-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, #0f766e, #0ea5e9);
+  color: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--shadow);
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.btn-white {
+  background: #ffffff;
+  color: var(--primary-dark);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn-danger {
+  background: #dc2626;
+  color: #ffffff;
+  width: 100%;
+}
+
+.section-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.94rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--primary);
+}
+
+.search-results {
+  margin-top: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.search-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.search-item:last-child {
+  border-bottom: none;
+}
+
+.search-item small {
+  color: var(--muted);
+  font-size: 0.8rem;
+  display: block;
+}
+
+.stock-pill {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.stock-pill.in {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.stock-pill.out {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.unified-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.feature-card {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.feature-card:hover {
+  border-color: var(--primary);
+}
+
+.icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.page-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.info-row span {
+  color: var(--muted);
+}
+
+.info-row a {
+  color: var(--primary-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.map-modes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.mode-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.mode-btn:hover {
+  border-color: var(--primary);
+  background: #f0fdfa;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.stat {
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--primary-dark);
+}
+
+.stat span {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .unified-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><div class="app-shell"><header class="app-header"><div class="brand"><div class="brand-icon" aria-hidden="true"><svg width="46" height="46" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#0284c7"></rect><path d="M20 31s-9.5-5.7-9.5-13a5.5 5.5 0 0 1 9.5-3.8A5.5 5.5 0 0 1 29.5 18C29.5 25.3 20 31 20 31Z" fill="#fff"></path><path d="M12.5 19h3.5l2-4 3 8 2-4h4.5" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><div><h1>CarePlus Medical Shop</h1><p class="subtitle">Licensed Pharmacy &amp; Healthcare</p></div></div><button type="button" class="status-pill "><span class="dot"></span><span>Open Now</span></button></header><nav class="top-nav" aria-label="Main navigation"><button type="button" class="nav-btn active">Home</button><button type="button" class="nav-btn ">Location &amp; GPS</button><button type="button" class="nav-btn ">License</button><button type="button" class="nav-btn ">About &amp; Experience</button><button type="button" class="nav-btn ">Services</button><button type="button" class="nav-btn ">Contact</button></nav><section class="hero-card"><div><span class="badge">Govt. Approved Pharmacy</span><h2>Trusted Medicines &amp; Care Near You</h2><p style="font-size: 0.9rem; opacity: 0.92;">Genuine medicines, certified pharmacists, and fast local support.</p></div><button type="button" class="btn btn-white">Find Nearby / GPS</button></section><section><h3 class="section-title">Quick Medicine Search</h3><input class="search-input" placeholder="Search any medicine (e.g. Dolo, Metformin, Augmentin, Allegra)..." type="search" value=""></section><section><h3 class="section-title">Medical Shop Pages &amp; Services</h3><div class="unified-grid"><button type="button" class="feature-card"><div class="icon-box" style="background: rgb(219, 234, 254); color: rgb(29, 78, 216);">📍</div><div><h4>Nearby Location &amp; GPS</h4><p class="subtitle">Place, GPS, Car, Bus &amp; Hotels</p></div></button><button type="button" class="feature-card"><div class="icon-box" style="background: rgb(204, 251, 241); color: rgb(15, 118, 110);">🛡️</div><div><h4>Government License</h4><p class="subtitle">Drug License &amp; Pharmacist Reg.</p></div></button><button type="button" class="feature-card"><div class="icon-box" style="background: rgb(254, 243, 199); color: rgb(180, 83, 9);">🏆</div><div><h4>Experiences &amp; About</h4><p class="subtitle">12+ years service &amp; 4.9★ trust</p></div></button><button type="button" class="feature-card"><div class="icon-box" style="background: rgb(220, 252, 231); color: rgb(21, 128, 61);">📞</div><div><h4>Contact Information</h4><p class="subtitle">Call, email &amp; emergency helpline</p></div></button><button type="button" class="feature-card"><div class="icon-box" style="background: rgb(255, 228, 230); color: rgb(190, 18, 60);">💊</div><div><h4>Patient Services</h4><p class="subtitle">Rx Upload, Delivery, Refills &amp; 24/7</p></div></button></div></section></div></div>
+    <script type="module" src="./CarePlus Medical Shop — Trusted Pharmacy_files/main.jsx"></script>
+  
+
+</body></html>

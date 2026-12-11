@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Services — CarePlus Medical Shop</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%230284c7'/%3E%3Cpath d='M20 31s-9.5-5.7-9.5-13a5.5 5.5 0 0 1 9.5-3.8A5.5 5.5 0 0 1 29.5 18C29.5 25.3 20 31 20 31Z' fill='%23fff'/%3E%3Cpath d='M12.5 19h3.5l2-4 3 8 2-4h4.5' stroke='%230284c7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <a class="brand-icon" id="brandLogoBtn" href="index.html" title="CarePlus Medical Shop"></a>
+        <div>
+          <h1>CarePlus Medical Shop</h1>
+          <p class="subtitle">Licensed Pharmacy &amp; Healthcare</p>
+        </div>
+      </div>
+      <a class="status-pill" id="storeStatus" href="about.html#timings">
+        <span class="dot"></span>
+        <span id="storeStatusText">Open Now</span>
+      </a>
+    </header>
+
+    <nav class="top-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="location.html">Location &amp; GPS</a>
+      <a class="nav-link" href="license.html">License</a>
+      <a class="nav-link" href="about.html">About &amp; Experience</a>
+      <a class="nav-link active" href="services.html">Services</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+
+    <section class="page-card" id="prescription">
+      <h2>Upload Prescription</h2>
+      <form class="form-stack" id="rxForm">
+        <label class="field">
+          <span>Patient Name</span>
+          <input type="text" id="rxPatientName" required placeholder="Enter full name" />
+        </label>
+        <label class="field">
+          <span>Phone Number</span>
+          <input type="tel" id="rxPhone" required placeholder="+91 98765 43210" />
+        </label>
+        <label class="field">
+          <span>Prescription Photo / PDF</span>
+          <input type="file" accept="image/*,.pdf" class="file-input" id="rxFile" required />
+        </label>
+        <p class="note" id="rxStatus">Select an image or PDF to attach.</p>
+        <button type="submit" class="btn btn-primary full-width" style="background:var(--primary);color:#fff;">Submit Prescription</button>
+      </form>
+    </section>
+
+    <section class="page-card" id="delivery">
+      <h2>Home Delivery &amp; Order Tracking</h2>
+      <p>Fast 30–60 minute local delivery within 5 km. Cash &amp; UPI accepted on delivery.</p>
+      <form id="deliveryForm" class="form-stack">
+        <label class="field">
+          <span>Check Delivery PIN / Area</span>
+          <input type="text" id="pinInput" placeholder="e.g. 400001 or Main Market" required />
+        </label>
+        <button type="submit" class="btn btn-primary full-width" style="background:var(--primary);color:#fff;">Check Availability</button>
+      </form>
+      <p class="note" id="deliveryStatus"></p>
+      <div class="tracker-box">
+        <strong>Sample Order #CP-1042</strong>
+        <span>Status: Out for delivery • ETA 20 mins</span>
+      </div>
+    </section>
+
+    <section class="page-card" id="refill">
+      <h2>Medicine Refill Reminders</h2>
+      <form class="form-stack" id="refillForm">
+        <label class="field">
+          <span>Medicine Name</span>
+          <input type="text" id="refillMed" required placeholder="e.g. Metformin 500mg" />
+        </label>
+        <label class="field">
+          <span>Repeat Every</span>
+          <select id="refillCycle">
+            <option value="15 days">Every 15 days</option>
+            <option value="30 days" selected>Every 30 days</option>
+            <option value="60 days">Every 60 days</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary full-width" style="background:var(--primary);color:#fff;">Save Refill Reminder</button>
+        <p class="note" id="refillStatus"></p>
+      </form>
+    </section>
+
+    <section class="page-card" id="checkup">
+      <h2>In-Store Health Checkups</h2>
+      <div class="info-row"><span>Blood Pressure (BP) Check</span><strong>Free / Walk-in</strong></div>
+      <div class="info-row"><span>Blood Sugar (Glucometer)</span><strong>₹50</strong></div>
+      <div class="info-row"><span>BMI &amp; Oxygen SpO2</span><strong>Free / Walk-in</strong></div>
+      <button type="button" class="btn btn-primary full-width" id="bookCheckupBtn" style="background:var(--primary);color:#fff;">Request Walk-In Slot</button>
+      <p class="note" id="checkupStatus"></p>
+    </section>
+
+    <section class="page-card" id="emergency">
+      <h2>24/7 Emergency Support</h2>
+      <p>Need urgent medicines at night? Call our on-duty pharmacist or locate the nearest 24-hour counter.</p>
+      <a class="btn btn-danger full-width" href="tel:+919876500000">Call Emergency Helpline (+91 98765 00000)</a>
+      <a class="btn btn-primary full-width" style="background:var(--primary);color:#fff;"
+         href="https://www.google.com/maps/search/?api=1&query=24+hour+pharmacy+near+me" target="_blank" rel="noopener noreferrer">
+        Find 24/7 Pharmacy on Google Maps
+      </a>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
